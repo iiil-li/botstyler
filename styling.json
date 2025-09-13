@@ -1,0 +1,270 @@
+{
+    "title": "styling",
+    "steps": [
+        {
+            "type": "setViewport",
+            "width": 631,
+            "height": 1293,
+            "deviceScaleFactor": 1,
+            "isMobile": false,
+            "hasTouch": false,
+            "isLandscape": false
+        },
+        {
+            "type": "navigate",
+            "url": "https://compressions.cc/p/teaching",
+            "assertedEvents": [
+                {
+                    "type": "navigation",
+                    "url": "https://compressions.cc/p/teaching",
+                    "title": "teaching | compressions.cc"
+                }
+            ]
+        },
+        {
+            "type": "keyDown",
+            "frame": [
+                1,
+                0
+            ],
+            "target": "main",
+            "key": "Control"
+        },
+        {
+            "type": "keyDown",
+            "frame": [
+                1,
+                0
+            ],
+            "target": "main",
+            "key": "f"
+        },
+        {
+            "type": "keyUp",
+            "key": "Escape",
+            "frame": [
+                1,
+                0
+            ],
+            "target": "main"
+        },
+        {
+            "type": "doubleClick",
+            "target": "main",
+            "selectors": [
+                [
+                    "#magicdomid8 > span"
+                ],
+                [
+                    "xpath///*[@id=\"magicdomid8\"]/span"
+                ],
+                [
+                    "pierce/#magicdomid8 > span"
+                ]
+            ],
+            "offsetY": 15,
+            "offsetX": 276,
+            "frame": [
+                1,
+                0
+            ]
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "li:nth-of-type(19) span"
+                ],
+                [
+                    "xpath///*[@id=\"editbar\"]/ul[1]/li[19]/div/span"
+                ],
+                [
+                    "pierce/li:nth-of-type(19) span"
+                ]
+            ],
+            "offsetY": 13,
+            "offsetX": 37
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "li:nth-of-type(19) li:nth-of-type(21)"
+                ],
+                [
+                    "xpath///*[@id=\"editbar\"]/ul[1]/li[19]/div/ul/li[21]"
+                ],
+                [
+                    "pierce/li:nth-of-type(19) li:nth-of-type(21)"
+                ]
+            ],
+            "offsetY": 27,
+            "offsetX": 46
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "Meta"
+        },
+        {
+            "type": "keyUp",
+            "key": "Meta",
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "#font-color span"
+                ],
+                [
+                    "xpath///*[@id=\"font-color\"]/div/span"
+                ],
+                [
+                    "pierce/#font-color span"
+                ]
+            ],
+            "offsetY": 19,
+            "offsetX": 8
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "#font-color li:nth-of-type(2)"
+                ],
+                [
+                    "xpath///*[@id=\"font-color\"]/div/ul/li[2]"
+                ],
+                [
+                    "pierce/#font-color li:nth-of-type(2)"
+                ]
+            ],
+            "offsetY": 34,
+            "offsetX": 55
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "#magicdomid11 > span"
+                ],
+                [
+                    "xpath///*[@id=\"magicdomid11\"]/span"
+                ],
+                [
+                    "pierce/#magicdomid11 > span"
+                ]
+            ],
+            "offsetY": 30,
+            "offsetX": 584,
+            "frame": [
+                1,
+                0
+            ]
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "span.color\\:black"
+                ],
+                [
+                    "xpath///*[@id=\"magicdomid38\"]/span[2]"
+                ],
+                [
+                    "pierce/span.color\\:black"
+                ]
+            ],
+            "offsetY": 53,
+            "offsetX": 7.53125,
+            "frame": [
+                1,
+                0
+            ],
+            "duration": 1254
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "#font-color > div"
+                ],
+                [
+                    "xpath///*[@id=\"font-color\"]/div"
+                ],
+                [
+                    "pierce/#font-color > div"
+                ],
+                [
+                    "text/blackColorblackredgreenblueyelloworange"
+                ]
+            ],
+            "offsetY": 4,
+            "offsetX": 93
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "#font-color li:nth-of-type(7)"
+                ],
+                [
+                    "xpath///*[@id=\"font-color\"]/div/ul/li[7]"
+                ],
+                [
+                    "pierce/#font-color li:nth-of-type(7)"
+                ]
+            ],
+            "offsetY": 28,
+            "offsetX": 40
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "#magicdomid11 > span"
+                ],
+                [
+                    "xpath///*[@id=\"magicdomid11\"]/span"
+                ],
+                [
+                    "pierce/#magicdomid11 > span"
+                ]
+            ],
+            "offsetY": 8,
+            "offsetX": 547,
+            "frame": [
+                1,
+                0
+            ]
+        },
+        {
+            "type": "keyDown",
+            "frame": [
+                1,
+                0
+            ],
+            "target": "main",
+            "key": "Meta"
+        },
+        {
+            "type": "keyUp",
+            "key": "Meta",
+            "frame": [
+                1,
+                0
+            ],
+            "target": "main"
+        }
+    ]
+}

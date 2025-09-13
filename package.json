@@ -1,0 +1,17 @@
+{
+  "name": "botstyler",
+  "version": "1.0.0",
+  "description": "Automated styling bot for etherpad documents",
+  "main": "botstyler.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["etherpad", "automation", "styling"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "axios": "^1.11.0",
+    "puppeteer": "^24.19.0"
+  }
+}
